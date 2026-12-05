@@ -1,0 +1,15 @@
+# Dataset downloads & extracted directories
+images/
+annotations/
+*.tar.gz
+
+# Generated local artifacts (keep assets/ tracked)
+*.png
+!assets/*.png
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
